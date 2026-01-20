@@ -1,2 +1,2 @@
 # rosalind-bioinformatics-problems
-Python solutions to selected Rosalind bioinformatics problems, with biological context and algorithmic notes.
+This repository contains my solutions to selected Rosalind bioinformatics problems, written to reinforce algorithmic thinking, biological concepts, and Python proficiency. Solutions prioritize clarity and biological intuition over extreme code golfing.
